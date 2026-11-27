@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Local-LLM-Serving-Apple-Silicon-Inference/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Local-LLM-Serving-Apple-Silicon-Inference?style=flat-square&logo=github&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Local-LLM-Serving-Apple-Silicon-Inference/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Local-LLM-Serving-Apple-Silicon-Inference?style=flat-square&logo=github&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Local-LLM-Serving-Apple-Silicon-Inference/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Local-LLM-Serving-Apple-Silicon-Inference?style=flat-square&logo=github&color=blue" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Local-LLM-Serving-Apple-Silicon-Inference/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Local-LLM-Serving-Apple-Silicon-Inference?style=flat-square&logo=github&color=red" alt="GitHub Issues" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Local-LLM-Serving-Apple-Silicon-Inference/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg?style=flat-square" alt="License: MIT" /></a>
@@ -64,7 +64,7 @@ Commercial, cloud-hosted inference platforms, proprietary desktop wrappers, and 
 
 ## 🛠️ Open-Source Equivalents &amp; Frameworks
 
-Free and open-source software (FOSS) Apple Silicon MLX servers, Metal-accelerated C/C++ engines, distributed Mac clustering frameworks, and open-source local AI desktops. Each category is sorted by GitHub star counts in descending order.
+Free and open-source software (FOSS) Apple Silicon MLX servers, Metal-accelerated C/C++ engines, distributed Mac clustering frameworks, and open-source local AI desktops. Each category is sorted by GitHub Stars_Counts in descending order.
 
 ### ⚡ Apple Silicon Native MLX &amp; Metal Inference Engines
 
